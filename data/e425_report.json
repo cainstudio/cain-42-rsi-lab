@@ -1,0 +1,490 @@
+{
+ "schema": "cain42.ledger.run.v1",
+ "evolution": "LEDGER",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-27T16:09:55Z",
+ "title": "The equal-experience ledger: the memory buys coordination, not a higher ceiling",
+ "verdict": "EQUAL_EXPERIENCE_LEDGER_VERIFIED",
+ "hypotheses": {
+  "H1_equal_experience_parity": {
+   "verdict": "SUPPORTED",
+   "studies": {
+    "E419-S": {
+     "single": [
+      40,
+      38
+     ],
+     "colony": [
+      40,
+      38
+     ],
+     "gap": [
+      0,
+      0
+     ],
+     "n": 40
+    },
+    "SMF": {
+     "single": [
+      72,
+      72
+     ],
+     "colony": [
+      72,
+      72
+     ],
+     "gap": [
+      0,
+      0
+     ],
+     "n": 72
+    },
+    "E422-M": {
+     "single": [
+      8
+     ],
+     "colony": [
+      8
+     ],
+     "gap": [
+      0
+     ],
+     "n": 8
+    }
+   },
+   "rule": "colony and single agent with the same total experience are within 2 solved tasks"
+  },
+  "H2_content_exception": {
+   "verdict": "SUPPORTED",
+   "division_gen3_colony": 0.375,
+   "division_gen3_solo": 0.125,
+   "gap": 0.25,
+   "rule": "when the task needs content no single agent holds, the colony wins by >= 0.10"
+  },
+  "H3_bounded_combination_gain": {
+   "verdict": "SUPPORTED",
+   "portfolio_minus_top1": [
+    0.0,
+    0.08333333333333337
+   ],
+   "portfolio_minus_best_single": [
+    0.0,
+    0.04166666666666663
+   ],
+   "rule": "the portfolio does not exceed the best single on salt 1, exceeds it by <= 0.05 on salt 2, and ties the top-1 there; the gain is bounded and carries a false-accept cost on salt 1"
+  },
+  "H4_axes_classified": {
+   "verdict": "SUPPORTED",
+   "negative_knowledge": {
+    "verdict": "PARTIAL",
+    "axis": "efficiency (37.4% less work, not a capability gain)"
+   },
+   "auditor_quorum": {
+    "verdict": "NEGATIVE_KNOWLEDGE_AUDITOR_QUORUM_SUPPORTED",
+    "axis": "safety (unanimous-k tolerates k-1 colluders)"
+   }
+  },
+  "H5_evidence_integrity": {
+   "verdict": "SUPPORTED",
+   "studies": 8,
+   "seals_allowed": 8
+  },
+  "H6_external_review": {
+   "verdict": "BLOCKED",
+   "status": "NOT_OBTAINED"
+  }
+ },
+ "rows": [
+  {
+   "evolution": "E419-S",
+   "snapshot": "e419s-snapshot.json",
+   "verdict": "GOVERNED_MEMORY_SCALING_LAW_SUPPORTED",
+   "seal": "OMEGA-000000577",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "a2ceee7fc85594a3827edc617f987ab4d6bd35778883ae6ebc0895ea7e46b556",
+   "headline": {
+    "shared_salt1": 40,
+    "shared_salt2": 38,
+    "private16_salt1": 9,
+    "private16_salt2": 9,
+    "private4_salt1": 22,
+    "solo_salt1": 40,
+    "solo_salt2": 38,
+    "gap4": 18,
+    "gap16": 31,
+    "library_shared": 34,
+    "library_nodedup": 207,
+    "unverified_false": 3,
+    "shared_false": 0,
+    "entries": 47,
+    "os_processes": 109,
+    "model_calls": 0
+   },
+   "axis": "capability-parity",
+   "title": "memory scaling law"
+  },
+  {
+   "evolution": "SMF",
+   "snapshot": "smf-snapshot.json",
+   "verdict": "GOVERNED_MEMORY_FRONTIER_AND_AGENT_SUBSTITUTABILITY_SUPPORTED",
+   "seal": "OMEGA-000000580",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "f221d023ec817e842da05217b45bf246b97f670271c8af7ede8a530705aecbc0",
+   "headline": {
+    "composition_length": {
+     "0": 2,
+     "1": 4,
+     "2": 8,
+     "3": 16,
+     "4": 32,
+     "5": 64
+    },
+    "full_salt1": 72,
+    "full_salt2": 72,
+    "isolated_salt1": 1,
+    "isolated_salt2": 0,
+    "generalist_salt1": 72,
+    "depth_limited_salt1": 26,
+    "no_admission_salt1": 30,
+    "primitives_salt1": 1,
+    "churn_tasks_salt1": 14,
+    "churn_full_salt1": 14,
+    "churn_memory_loss_salt1": 8,
+    "entries": 244,
+    "eris_compounds": 12,
+    "poison_admitted": 0,
+    "model_calls": 0,
+    "transport_refused": true,
+    "logs_identical": true,
+    "remote_compute": true,
+    "churn_tasks_salt2": 18,
+    "churn_full_salt2": 18,
+    "churn_memory_loss_salt2": 9
+   },
+   "axis": "capability-parity",
+   "title": "frontier law"
+  },
+  {
+   "evolution": "E422-M",
+   "snapshot": "e422m-snapshot.json",
+   "verdict": "GOVERNED_MEMORY_EXPERIMENT_COORDINATION_SUPPORTED",
+   "seal": "OMEGA-000000583",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "688a63910b203efeba82da142130e35e446eb4434ecbbeadf647a9dee4f626b2",
+   "headline": {
+    "shared_correct": [
+     8,
+     8
+    ],
+    "isolated_correct": [
+     4,
+     5
+    ],
+    "shared_sealed": [
+     0.9111,
+     0.9185
+    ],
+    "isolated_sealed": [
+     0.7392,
+     0.7986
+    ],
+    "isolated_coverage": [
+     202.0,
+     201.62
+    ],
+    "single_correct": 8,
+    "single_sealed": 0.9111,
+    "memory_entries": 393,
+    "probes": "7/7",
+    "poison_rejected": true,
+    "poison_mean": 0.380859375,
+    "model_calls": 0,
+    "oracle": 0.9111328125
+   },
+   "axis": "capability-parity",
+   "title": "experiment coordination"
+  },
+  {
+   "evolution": "E420-M",
+   "snapshot": "e420m-snapshot.json",
+   "verdict": "DIVISION_OF_LABOUR_SUPPORTED",
+   "seal": "OMEGA-000000575",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "9c715c95bf4b3c0e881dc3ffdba1695920b1a4b4d5219170e742a07375f11c03",
+   "headline": {
+    "primary": {
+     "gen2": {
+      "solved": 24,
+      "n": 24,
+      "rate": 1.0
+     },
+     "gen3": {
+      "solved": 6,
+      "n": 16,
+      "rate": 0.375
+     },
+     "false_solves": 0,
+     "false_admitted": 0,
+     "library": 82
+    },
+    "siloed": {
+     "gen2": {
+      "solved": 2,
+      "n": 24,
+      "rate": 0.083333
+     },
+     "gen3": {
+      "solved": 0,
+      "n": 16,
+      "rate": 0.0
+     },
+     "false_solves": 0,
+     "false_admitted": 0,
+     "library": 32
+    },
+    "homogeneous": {
+     "gen2": {
+      "solved": 24,
+      "n": 24,
+      "rate": 1.0
+     },
+     "gen3": {
+      "solved": 3,
+      "n": 16,
+      "rate": 0.1875
+     },
+     "false_solves": 0,
+     "false_admitted": 0,
+     "library": 75
+    },
+    "solo": {
+     "gen2": {
+      "solved": 24,
+      "n": 24,
+      "rate": 1.0
+     },
+     "gen3": {
+      "solved": 2,
+      "n": 16,
+      "rate": 0.125
+     },
+     "false_solves": 0,
+     "false_admitted": 0,
+     "library": 71
+    },
+    "unverified": {
+     "gen2": {
+      "solved": 24,
+      "n": 24,
+      "rate": 1.0
+     },
+     "gen3": {
+      "solved": 7,
+      "n": 16,
+      "rate": 0.4375
+     },
+     "false_solves": 0,
+     "false_admitted": 1,
+     "library": 82
+    },
+    "replication": {
+     "gen2": {
+      "solved": 24,
+      "n": 24,
+      "rate": 1.0
+     },
+     "gen3": {
+      "solved": 10,
+      "n": 16,
+      "rate": 0.625
+     },
+     "false_solves": 0,
+     "false_admitted": 0,
+     "library": 71
+    },
+    "false_admitted": {
+     "DIVERSE_MEMORY": 0,
+     "DIVERSE_SILOED": 0,
+     "HOMOGENEOUS": 0,
+     "SOLO": 0,
+     "UNVERIFIED": 1
+    }
+   },
+   "axis": "content-exception",
+   "title": "division of labour"
+  },
+  {
+   "evolution": "PRSI",
+   "snapshot": "prsi-snapshot.json",
+   "verdict": "NOT_SUPPORTED",
+   "seal": "OMEGA-000000587",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "f71bd558fbe0bb6b09cb76347942eed6ecded11d627d9341857794bc40ad9d18",
+   "headline": {
+    "top1": [
+     0.75,
+     0.6666666666666666
+    ],
+    "top3_any": [
+     0.75,
+     0.75
+    ],
+    "top3_maj": [
+     0.75,
+     0.6666666666666666
+    ],
+    "oracle": [
+     0.75,
+     0.7083333333333334
+    ],
+    "false_accepts": {
+     "top1": [
+      0.0,
+      0.0
+     ],
+     "top3_any": [
+      0.041666666666666664,
+      0.0
+     ]
+    },
+    "recovered": [
+     false,
+     true
+    ],
+    "memory_entries": 21,
+    "probes": "6/6",
+    "model_calls": 0
+   },
+   "axis": "no-free-lift",
+   "title": "portfolio promotion"
+  },
+  {
+   "evolution": "E423-R",
+   "snapshot": "e423r-snapshot.json",
+   "verdict": "PARTIAL",
+   "seal": "OMEGA-000000585",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "407c15d25732837340af5842afb383d3bad92d344bf48905aa3891dd977707e4",
+   "headline": {
+    "whole_rank_rho_40": {
+     "primary": 0.950291,
+     "replication": 0.861892
+    },
+    "whole_rank_rho_8": {
+     "primary": 0.891186,
+     "replication": 0.840812
+    },
+    "top6_membership_overlap": {
+     "primary": 6,
+     "replication": 6
+    },
+    "top6_order_rho_40": {
+     "primary": 0.5,
+     "replication": -0.5
+    },
+    "top1_agreement_40": {
+     "primary": 1.0,
+     "replication": 0.0
+    },
+    "top1_agreement_8": {
+     "primary": 0.807143,
+     "replication": 0.285714
+    },
+    "worlds_evaluated": 1920,
+    "fabrication": {
+     "twenty_bad_4_rows": 0.946985,
+     "one_row_36_rows": 0.9
+    }
+   },
+   "axis": "reliability-negative",
+   "title": "ranking reliability"
+  },
+  {
+   "evolution": "E422-N",
+   "snapshot": "e422n-snapshot.json",
+   "verdict": "PARTIAL",
+   "seal": "OMEGA-000000582",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "a7d54b9770eddf4ea50235edca47db6b3f5f840b33dde94303692bb2359a0def",
+   "headline": {
+    "neg_reaudit_units": 240.42,
+    "isolated_units": 384.0,
+    "pos_verified_units": 388.0,
+    "neg_unverified_units": 99.0,
+    "neg_unverified_poison_rate": 0.0,
+    "neg_reaudit_poison_rate": 1.0,
+    "neg_capped_poison_rate": 1.0,
+    "poison_caught": 48,
+    "chains_ok": 288,
+    "episodes": 288,
+    "model_calls": 0,
+    "verdict": "PARTIAL",
+    "reaudit_units": 240.42,
+    "saving_pct": 37.4,
+    "reaudit_share_pct": 30.8,
+    "replication_ratio": 0.6263,
+    "process_drill_pids": 96,
+    "process_drill_parity": true,
+    "external_review": "NOT_OBTAINED"
+   },
+   "axis": "efficiency",
+   "title": "negative knowledge"
+  },
+  {
+   "evolution": "E423-N",
+   "snapshot": "e423n-snapshot.json",
+   "verdict": "NEGATIVE_KNOWLEDGE_AUDITOR_QUORUM_SUPPORTED",
+   "seal": "OMEGA-000000588",
+   "seal_verdict": "ALLOWED",
+   "merkle_root": "48e55db701b9e1c58e68a68b14690906e97cca09ce8b4459c5d0cfd0d2bd258c",
+   "headline": {
+    "single_poison1": 0.0,
+    "one_auditor_poison1": 0.0,
+    "unanimous2_poison1": 1.0,
+    "unanimous2_poison2": 0.0,
+    "majority3_poison2": 0.0,
+    "unanimous3_poison2": 1.0,
+    "isolated_rows": 24576.0,
+    "single_rows": 7728.0,
+    "max_audited_rows": 8078.8,
+    "clean_rate_all_arms": {
+     "isolated": 1.0,
+     "single": 1.0,
+     "one_auditor": 1.0,
+     "unanimous2": 1.0,
+     "majority3": 1.0,
+     "unanimous3": 1.0
+    },
+    "chains_ok": 576,
+    "episodes": 576,
+    "model_calls": 0,
+    "verdict": "NEGATIVE_KNOWLEDGE_AUDITOR_QUORUM_SUPPORTED",
+    "process_drill_pids": 2,
+    "process_drill_refuted": true,
+    "external_review": "NOT_OBTAINED"
+   },
+   "axis": "safety",
+   "title": "auditor quorum"
+  }
+ ],
+ "doctrine": {
+  "statement": "At equal total experience, one governed memory does not raise what one agent can compute from the same content: the colony matches a single careful agent in 3/3 same-experience controls. What the memory does raise is what a team can hold and combine: parity when the content is identical, a +25-point gain when the task needs foreign content (E420-M generation 3), and a bounded +4.2-point ensemble gain (PRSI salt 2) that carries a measured false-accept cost. The memory is an evidence and combination fabric, not a free capability multiplier.",
+  "supports": [
+   "E419-S",
+   "SMF",
+   "E422-M",
+   "E420-M gen-3",
+   "PRSI",
+   "E422-N",
+   "E423-N"
+  ],
+  "exception": "E420-M generation 3: colony 0.375 vs solo 0.125 (+0.25), because the task needs foreign content.",
+  "falsifier": "A future study that shows a colony beating a single agent with identical total experience and identical available content on a held-out task would falsify the parity clause.",
+  "limits": [
+   "Constructed substrates; deterministic agents, not LLM agents; 0 model calls.",
+   "Parity is measured on solved tasks, not wall-clock or cost.",
+   "The ledger reads published snapshots and seals; it does not re-run the studies.",
+   "External reviewer NOT OBTAINED; no third-party audit; not general RSI."
+  ]
+ }
+}

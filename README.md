@@ -1,0 +1,48 @@
+# CAIN-42 RSI Lab
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+
+A lab, not a landing page. Six notebooks, a 695-bundle registry, the paired rows behind the headline RSI claims, and exercises whose expected answers you can recompute. Plan **8–14 hours**.
+
+The rule of the lab: **no number is taken on authority.** Every function in `labkit.py` reads the sealed rows in `data/` and recomputes the statistic. Where a published value exists, the notebook compares it with the recomputation. If they disagree, that is a finding — open an issue.
+
+## Start in 3 minutes
+
+```bash
+git clone https://github.com/cainstudio/cain-42-rsi-lab && cd cain-42-rsi-lab
+pip install -r requirements.txt
+python3 lab.py stats
+python3 lab.py search ksr memory
+jupyter lab notebooks/
+```
+
+No key, no account, no engine. `data/` is copied byte-for-byte from the sealed bundles; `data/SOURCES.json` records each bundle and SHA-256.
+
+## The path
+
+| # | Module | Time | What you do |
+|---|---|---|---|
+| 0 | [How a bundle works](SYLLABUS.md#module-0) | 30 min | Read a manifest, a Merkle root, a preregistration and a verifier |
+| 1 | [Decidability](notebooks/01_decidability.ipynb) | 2 h | Recompute 50 contrasts; find the 80% that cannot detect 5 points |
+| 2 | [Inheritance](notebooks/02_inheritance.ipynb) | 2 h | Recompute PRS-1's +0.300/+0.313; inspect the random control |
+| 3 | [Governed memory](notebooks/03_memory.ipynb) | 2 h | Recompute KSR-34's arms; separate memory from headcount |
+| 4 | [Poison & transfer](notebooks/04_poison_and_transfer.ipynb) | 2 h | Recompute E155 and XLT-1, both negative |
+| 5 | [Allocation](notebooks/05_allocation.ipynb) | 2 h | Recompute DG7/CSP-2; find where a policy wins and where it does not |
+| 6 | [Evaluator integrity](notebooks/06_evaluator_integrity.ipynb) | 1.5 h | Recompute the mutation audit that found our own tests weak |
+| 7 | [Design one](SYLLABUS.md#module-7) | 1 h | Write a preregistration with SESOI, MDE, power and a falsifier |
+
+## What is here
+
+- [`registry.json`](registry.json) / [`registry.csv`](registry.csv) — every OMEGA-ALLOWED bundle with seal, size, verifier and tags. `lab.py` searches it.
+- [`data/`](data/) — the rows and reports for the exercises, with `SOURCES.json`.
+- [`labkit.py`](labkit.py) — pure-stdlib statistics; no CAIN imports.
+- [`EXERCISES.md`](EXERCISES.md) — expected answers and the sentence each exercise supports.
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to report a non-reproduction.
+
+## Honest scope
+
+The **engines are withheld**, so this is a record-level lab: you recompute the published statistics from the published rows, not the original training. The data are constructed microcosms unless a bundle says otherwise. External reviewer attestations: **0**.
+
+If you want to verify the artifacts themselves, clone [cain-42-rsi-evidence](https://github.com/cainstudio/cain-42-rsi-evidence) and run `verify_all.py`.
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**

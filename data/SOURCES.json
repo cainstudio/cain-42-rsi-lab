@@ -1,0 +1,70 @@
+{
+ "note": "Copied byte-for-byte from the sealed bundle. The bundle remains the evidence.",
+ "files": [
+  {
+   "file": "rsd_rows.json",
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "sha256": "4dd5543ae58e10811e91d95e1942f949ddc6a447842fe2fffb41d48011d2c0c7"
+  },
+  {
+   "file": "rsd_report.json",
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "sha256": "22b6557319588338f5f457189a4480c0bf7a04286506d9fa95cda4aa3b928b73"
+  },
+  {
+   "file": "prs_report.json",
+   "bundle": "prs-pure-rsi-genesis-2026-11-29",
+   "sha256": "75cdd980ef3c7b9e34468d6bee2fcdf2b997cba32ab8c555f8d755863e70d9e8"
+  },
+  {
+   "file": "e419s_report.json",
+   "bundle": "e419s-memory-scaling-law-2026-11-27",
+   "sha256": "67388c9a6f306809247b850beb271e5e90dfa3e629237fcbfd5bddf6e6d8756a"
+  },
+  {
+   "file": "e425_report.json",
+   "bundle": "e425-ledger-2026-11-27",
+   "sha256": "d52d42186c21b540cbc30ad1cea05f17a0bbcf02ef157c2bf9f9b94373f2cf17"
+  },
+  {
+   "file": "ksr34_rows.json",
+   "bundle": "ksr34-open-ended-rsi-2026-12-03",
+   "sha256": "a2a73251cde270ef919ea60b3205ccef7eb72a43801c98c72f811016c608c854"
+  },
+  {
+   "file": "dg7_rows.json",
+   "bundle": "dg7-decision-grade-2026-11-30",
+   "sha256": "a18b687250d467cfbb5f70e1c73b397e68d81bcb864bbcd953a2fa040f81f7c1"
+  },
+  {
+   "file": "csp2_rows.json",
+   "bundle": "csp2-protocol-replication-2026-11-30",
+   "sha256": "e0c0a4e26414439efd95da3514a45727a35a7fc62860af7b18a23bef326f9839"
+  },
+  {
+   "file": "xlt1_rows.json",
+   "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+   "sha256": "9ec69e3253e139c3c0ccc8790de07322590f5d4ac00475c475b574b500c1f115"
+  },
+  {
+   "file": "sia19v_rows.json",
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "sha256": "1c93bcfcc5ce2fe58b36581357d29a42ecbb534812f556f39307ed1f971dd810"
+  },
+  {
+   "file": "sia19v_report.json",
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "sha256": "640b5f8e4a3e379693cb3a92ea29b18300b8fac7b24c4f712f6520a91672e385"
+  },
+  {
+   "file": "e123_metr.json",
+   "bundle": "e123-metr-time-horizon-comparison-2026-11-20",
+   "sha256": "b4ce1e869ce1c6ff53a391fbbc4f200a89ab721764fcb133c011c6f5b85e3199"
+  },
+  {
+   "file": "e155_confirmation.jsonl",
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "sha256": "da86112d3e1f23b95c7672410d595836ae2232cc22a3c7651a283a0ada0fd1dc"
+  }
+ ]
+}
