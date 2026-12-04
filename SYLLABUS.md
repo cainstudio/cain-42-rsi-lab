@@ -96,7 +96,8 @@ Use `labkit.paired` and the MDE formula in the notebook. A preregistration witho
 
 - Read `experiments/exp1/README.md` and reproduce the 20,000 rows.
 - Read `experiments/exp2/README.md`; explain why curation failed.
-- Propose EXP-3: a retention policy that preserves a canonical base and admits a new macro only after a held-out gain. Write the preregistration with SESOI and power.
+- Read `experiments/exp3/README.md`: a held-out admission signal repairs an incomplete library to 1.000 and beats double compute.
+- Inspect `experiments/exp3/LOOP_AUDIT.json`: FALSEWORK grade, the independent witness, and the signature. Then propose EXP-4 for changing vocabulary.
 
 ## Suggested 3-day schedule
 

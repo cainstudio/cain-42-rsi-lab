@@ -25,6 +25,7 @@ Two preregistered experiments with 40,000 task-runs are included in `experiments
 
 - **[EXP-1](experiments/exp1/)** — verified inheritance beats cold search (+63.6 pts), a random library (+82.8) and double compute (+24.7). **Continuous uncurated growth loses to a frozen library (−10 pts); H4 failed.**
 - **[EXP-2](experiments/exp2/)** — usage-count curation does **not** recover the frozen library (0.556 vs 1.000) and does **not** beat double compute (0.700). Retention is the bottleneck, not generation.
+- **[EXP-3](experiments/exp3/)** — a **held-out admission signal** repairs an 8-of-12 library to **1.000** without an oracle, beating growth (0.537), usage curation (0.558) and double compute (0.689). Audited: FALSEWORK **REAL**, independent witness passes on real and fails on a broken variant.
 
 Each experiment has a preregistration, 20,000 rows, a report, an Ed25519 signature, and a standalone verifier:
 
