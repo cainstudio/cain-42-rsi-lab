@@ -18,6 +18,23 @@ jupyter lab notebooks/
 
 No key, no account, no engine. `data/` is copied byte-for-byte from the sealed bundles; `data/SOURCES.json` records each bundle and SHA-256.
 
+
+## Executed experiments (the lab is running)
+
+Two preregistered experiments with 40,000 task-runs are included in `experiments/`:
+
+- **[EXP-1](experiments/exp1/)** — verified inheritance beats cold search (+63.6 pts), a random library (+82.8) and double compute (+24.7). **Continuous uncurated growth loses to a frozen library (−10 pts); H4 failed.**
+- **[EXP-2](experiments/exp2/)** — usage-count curation does **not** recover the frozen library (0.556 vs 1.000) and does **not** beat double compute (0.700). Retention is the bottleneck, not generation.
+
+Each experiment has a preregistration, 20,000 rows, a report, an Ed25519 signature, and a standalone verifier:
+
+```bash
+cd experiments/exp1 && python3 verify_offline.py
+cd ../exp2 && python3 verify_offline.py
+```
+
+They are **study-signed, not OMEGA-sealed**, and they are not external benchmarks.
+
 ## The path
 
 | # | Module | Time | What you do |

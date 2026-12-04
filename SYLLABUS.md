@@ -92,6 +92,12 @@ Write a preregistration for a study you would run. It must state:
 
 Use `labkit.paired` and the MDE formula in the notebook. A preregistration without an MDE is not admissible in this lab.
 
+## Module 8 — Run the new experiments (2 h)
+
+- Read `experiments/exp1/README.md` and reproduce the 20,000 rows.
+- Read `experiments/exp2/README.md`; explain why curation failed.
+- Propose EXP-3: a retention policy that preserves a canonical base and admits a new macro only after a held-out gain. Write the preregistration with SESOI and power.
+
 ## Suggested 3-day schedule
 
 - **Day 1:** modules 0–2 (4.5 h).
