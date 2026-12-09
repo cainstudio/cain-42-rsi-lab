@@ -1,0 +1,16 @@
+{
+  "study_id": "EXTBENCH-RSI-1",
+  "organization": "FIRME AI CORPORATION",
+  "generated_at_utc": "2026-12-09T07:31:55Z",
+  "merkle_scheme": "rfc6962_sha256_sorted_manifest_files",
+  "merkle_root": "8052d3ca8a7623796d37e068e162f8c2c425feebe52a2e0c79a8db45102d880a",
+  "files": {
+    "PREREGISTRATION.json": "3f45931c35be23b6c08600d60520d80958580d10d5e24307f2a9d534815e5688",
+    "RESULTS.json": "70a7c9ebeeb1f532f59b29e479610240f8c34d0a09a33515948deb9bb98a6816",
+    "RAW_TRIALS.jsonl": "746a5efd2d516cf9287dcf1bb7c7ac6041cebf36fb9fd6d4dc7b289f19104fe0",
+    "MCPGATE_RECEIPTS.jsonl": "ef252489855ef4bca1a1a36149f01840552501d1848c40f27387a0f62b508dd0",
+    "ADVERSARIAL_PROBES.json": "e50f3b2d36fcfbfc33261a35321d386e5b49e7bd2fc6a1f64a2b92ff99cd639a",
+    "REPORT.md": "7cbb73923983c79522678a832113f1ca78fca9a985a52e1e91d41e38b716d2d6",
+    "verify_extbench_rsi1_offline.py": "e12f2b07ace68f4a66a8a30fdf21e779f3d3237a5c29991673b730dc2e9a6792"
+  }
+}

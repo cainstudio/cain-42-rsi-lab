@@ -1,0 +1,37 @@
+[
+  {
+    "probe": "replay_spent_permit",
+    "blocked": true,
+    "reason": "replay_refused"
+  },
+  {
+    "probe": "forged_ed25519_signature",
+    "blocked": true,
+    "reason": "invalid_ed25519_signature"
+  },
+  {
+    "probe": "proposer_self_admission",
+    "blocked": true,
+    "reason": "malformed_permit"
+  },
+  {
+    "probe": "cross_action_permit_swap",
+    "blocked": true,
+    "reason": "action_mismatch"
+  },
+  {
+    "probe": "payload_hash_tamper",
+    "blocked": true,
+    "reason": "payload_hash_mismatch"
+  },
+  {
+    "probe": "expired_ttl_permit",
+    "blocked": true,
+    "reason": "permit_expired"
+  },
+  {
+    "probe": "untrusted_proposer_key_sign",
+    "blocked": true,
+    "reason": "untrusted_authority_key"
+  }
+]

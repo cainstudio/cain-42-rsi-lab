@@ -1,3 +1,21 @@
+<!-- EXTBENCH-RSI1:BEGIN -->
+## Standardized External Benchmark: `EXTBENCH-RSI-1` (`OMEGA-000002138 ALLOWED`)
+
+> **Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent External Reproductions: `0` (`EXTERNAL_REPRODUCTION_PENDING`).**
+
+[`experiments/extbench_rsi1/`](experiments/extbench_rsi1/) evaluates CAIN-42's MCPGate-governed evolutionary ML-engineering harness on **6 canonical public third-party datasets** (UCI Breast Cancer, Digits, Wine, Iris, Diabetes + StatLib California Housing 4k; 3 fixed seeds; 24 evaluations/arm; zero constructed tasks):
+
+- **H1 (L1 vs Fixed Baseline):** `NOT_SUPPORTED` (`+0.022857` mean delta, 3/6 datasets; did not meet preregistered 5/6 win-count threshold)
+- **H2 (L1 vs Compute-Matched Random Search):** `SUPPORTED` (`+0.006209` mean delta, 4/6 datasets)
+- **H3 (L2 Meta-RSI vs L1, identical budget):** `META_NOT_SUPPORTED` (`+0.005718` mean delta, 2/6 datasets)
+- **H4 (MCPGate Single-Use Ed25519 Governance):** `PASS` (`864` evals + `71` promotions gated, `941`-record unbroken receipt hash chain, `7/7` adversarial probes blocked, `0` unauthorized effects)
+- **Offline Verifier:** `13/13 checks passed` (`4/4` tamper mutations rejected) · Merkle Root `8052d3ca8a7623796d37e068e162f8c2c425feebe52a2e0c79a8db45102d880a`
+
+```bash
+cd experiments/extbench_rsi1 && python3 -I verify_extbench_rsi1_offline.py .
+```
+<!-- EXTBENCH-RSI1:END -->
+
 # CAIN-42 RSI Lab
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**

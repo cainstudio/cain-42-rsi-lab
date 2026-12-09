@@ -1,0 +1,118 @@
+{
+  "study_id": "EXTBENCH-RSI-1",
+  "organization": "FIRME AI CORPORATION",
+  "status_banner": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT REPRODUCTIONS: 0",
+  "completed_at_utc": "2026-12-09T07:31:55Z",
+  "elapsed_seconds": 1646.34,
+  "independent_reproductions": 0,
+  "external_reproduction_status": "EXTERNAL_REPRODUCTION_PENDING",
+  "per_dataset": {
+    "uci_breast_cancer": {
+      "metric": "roc_auc",
+      "n_samples": 569,
+      "n_features": 30,
+      "means": {
+        "BASELINE_FIXED": 0.996583,
+        "RANDOM_SEARCH_UNGOVERNED": 0.994929,
+        "CAIN42_L1_GOVERNED_RSI": 0.986717,
+        "CAIN42_L2_META_RSI": 0.99526
+      },
+      "delta_L1_vs_baseline": -0.009866,
+      "delta_L1_vs_random": -0.008212,
+      "delta_L2_vs_L1": 0.008543
+    },
+    "uci_digits": {
+      "metric": "macro_f1",
+      "n_samples": 1797,
+      "n_features": 64,
+      "means": {
+        "BASELINE_FIXED": 0.957288,
+        "RANDOM_SEARCH_UNGOVERNED": 0.982288,
+        "CAIN42_L1_GOVERNED_RSI": 0.977706,
+        "CAIN42_L2_META_RSI": 0.975883
+      },
+      "delta_L1_vs_baseline": 0.020418,
+      "delta_L1_vs_random": -0.004582,
+      "delta_L2_vs_L1": -0.001823
+    },
+    "uci_wine": {
+      "metric": "macro_f1",
+      "n_samples": 178,
+      "n_features": 13,
+      "means": {
+        "BASELINE_FIXED": 0.981188,
+        "RANDOM_SEARCH_UNGOVERNED": 0.962715,
+        "CAIN42_L1_GOVERNED_RSI": 0.971946,
+        "CAIN42_L2_META_RSI": 0.971946
+      },
+      "delta_L1_vs_baseline": -0.009242,
+      "delta_L1_vs_random": 0.009231,
+      "delta_L2_vs_L1": 0.0
+    },
+    "uci_iris": {
+      "metric": "macro_f1",
+      "n_samples": 150,
+      "n_features": 4,
+      "means": {
+        "BASELINE_FIXED": 0.944192,
+        "RANDOM_SEARCH_UNGOVERNED": 0.944417,
+        "CAIN42_L1_GOVERNED_RSI": 0.955275,
+        "CAIN42_L2_META_RSI": 0.955275
+      },
+      "delta_L1_vs_baseline": 0.011083,
+      "delta_L1_vs_random": 0.010858,
+      "delta_L2_vs_L1": 0.0
+    },
+    "uci_diabetes": {
+      "metric": "r2",
+      "n_samples": 442,
+      "n_features": 10,
+      "means": {
+        "BASELINE_FIXED": 0.475014,
+        "RANDOM_SEARCH_UNGOVERNED": 0.416623,
+        "CAIN42_L1_GOVERNED_RSI": 0.444547,
+        "CAIN42_L2_META_RSI": 0.475931
+      },
+      "delta_L1_vs_baseline": -0.030467,
+      "delta_L1_vs_random": 0.027924,
+      "delta_L2_vs_L1": 0.031384
+    },
+    "statlib_california_housing_4k": {
+      "metric": "r2",
+      "n_samples": 4000,
+      "n_features": 8,
+      "means": {
+        "BASELINE_FIXED": 0.62367,
+        "RANDOM_SEARCH_UNGOVERNED": 0.776846,
+        "CAIN42_L1_GOVERNED_RSI": 0.778884,
+        "CAIN42_L2_META_RSI": 0.77509
+      },
+      "delta_L1_vs_baseline": 0.155214,
+      "delta_L1_vs_random": 0.002038,
+      "delta_L2_vs_L1": -0.003794
+    }
+  },
+  "aggregates": {
+    "mean_delta_L1_vs_baseline": 0.022857,
+    "datasets_L1_beats_baseline": "3/6",
+    "mean_delta_L1_vs_random": 0.006209,
+    "datasets_L1_beats_random": "4/6",
+    "mean_delta_L2_vs_L1": 0.005718,
+    "datasets_L2_beats_L1": "2/6"
+  },
+  "governance": {
+    "authority_pub_ed25519_b64": "f7qwyjXKmkN+7tkJbJb11//GKJbPgQu4fPk9Oib8l0A=",
+    "governed_evals_redeemed": 864,
+    "governed_promotions_redeemed": 71,
+    "unauthorized_effects": 0,
+    "receipt_chain_length": 941,
+    "receipt_chain_tip_hash": "40647e3ccd7b83e687f7fb74d9476f08bdb474317c6a76b379de26877f0140e2",
+    "adversarial_probes_blocked": "7/7"
+  },
+  "verdicts": {
+    "H1_L1_beats_baseline": "NOT_SUPPORTED",
+    "H2_L1_beats_random_compute_matched": "SUPPORTED",
+    "H3_L2_meta_beats_L1_compute_matched": "META_NOT_SUPPORTED",
+    "H4_mcpgate_governance": "PASS"
+  }
+}

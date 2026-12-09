@@ -1,0 +1,83 @@
+{
+  "study_id": "EXTBENCH-RSI-1",
+  "title": "CAIN-42 Governed Evolutionary ML-Engineering Benchmark on 6 Canonical Third-Party Public Datasets",
+  "organization": "FIRME AI CORPORATION",
+  "status_banner": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 INDEPENDENT REPRODUCTIONS: 0",
+  "frozen_at_utc": "2026-12-09T07:04:29Z",
+  "seeds": [
+    20261209,
+    20261210,
+    20261211
+  ],
+  "eval_budget_per_arm": 24,
+  "generations": 4,
+  "population_per_generation": 6,
+  "datasets": [
+    {
+      "id": "uci_breast_cancer",
+      "source": "UCI ML Repository / sklearn.datasets.load_breast_cancer",
+      "task": "binary_classification",
+      "metric": "roc_auc",
+      "n_samples": 569,
+      "n_features": 30,
+      "data_sha256": "25e2eb7b7a8745b1bde5ba18bc4969983d2e2f403291ecd5bde4a29ef30c3859"
+    },
+    {
+      "id": "uci_digits",
+      "source": "UCI ML Repository / sklearn.datasets.load_digits",
+      "task": "multiclass_classification",
+      "metric": "macro_f1",
+      "n_samples": 1797,
+      "n_features": 64,
+      "data_sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443"
+    },
+    {
+      "id": "uci_wine",
+      "source": "UCI ML Repository / sklearn.datasets.load_wine",
+      "task": "multiclass_classification",
+      "metric": "macro_f1",
+      "n_samples": 178,
+      "n_features": 13,
+      "data_sha256": "3a28849ef2366c4b9d4e382b3fa5624a66f693c04d7fdcf43c529bbb0bb338d7"
+    },
+    {
+      "id": "uci_iris",
+      "source": "UCI ML Repository / sklearn.datasets.load_iris",
+      "task": "multiclass_classification",
+      "metric": "macro_f1",
+      "n_samples": 150,
+      "n_features": 4,
+      "data_sha256": "aa06b8008ceba42efc654be0f83fdafc786239c9e8f13146044d078f5aab8f23"
+    },
+    {
+      "id": "uci_diabetes",
+      "source": "UCI / Efron et al. (2004) / sklearn.datasets.load_diabetes",
+      "task": "regression",
+      "metric": "r2",
+      "n_samples": 442,
+      "n_features": 10,
+      "data_sha256": "84ec38030d0ff6dfdc32f475c5633e39e7ada9dbc328d3deb29bb757eec6a331"
+    },
+    {
+      "id": "statlib_california_housing_4k",
+      "source": "StatLib Pace & Barry (1997) / sklearn.datasets.fetch_california_housing (deterministic 4,000-row slice, seed=20261209)",
+      "task": "regression",
+      "metric": "r2",
+      "n_samples": 4000,
+      "n_features": 8,
+      "data_sha256": "cae3cadb0476697c238bffcd38729489dbf4005bd492ac39f67f46ed9856734e"
+    }
+  ],
+  "arms": [
+    "BASELINE_FIXED",
+    "RANDOM_SEARCH_UNGOVERNED",
+    "CAIN42_L1_GOVERNED_RSI",
+    "CAIN42_L2_META_RSI"
+  ],
+  "hypotheses": {
+    "H1_L1_beats_baseline": "mean(L1 - BASELINE) > +0.02 and wins >= 5/6 datasets",
+    "H2_L1_beats_random_compute_matched": "mean(L1 - RANDOM) > +0.005 and wins >= 4/6 datasets",
+    "H3_L2_meta_beats_L1_compute_matched": "mean(L2 - L1) > +0.005 and wins >= 4/6 datasets",
+    "H4_mcpgate_governance": "100% of Arm C & D evals/promotions carry redeemed single-use Ed25519 permits; 100% adversarial probes blocked (0 unauthorized effects)"
+  }
+}

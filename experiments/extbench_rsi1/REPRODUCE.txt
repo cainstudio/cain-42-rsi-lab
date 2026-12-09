@@ -1,0 +1,8 @@
+EXTBENCH-RSI-1 (CAIN-42 / FIRME AI CORPORATION)
+Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · INDEPENDENT REPRODUCTIONS: 0
+
+1. Verify sealed bundle offline (zero CAIN imports):
+   python3 -I verify_extbench_rsi1_offline.py .
+
+2. Re-run full benchmark from scratch (requires Python 3.10+, scikit-learn, cryptography):
+   python3 scripts/extbench_rsi1/run_extbench_rsi1.py
