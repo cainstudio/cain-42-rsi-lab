@@ -1,7 +1,7 @@
 <!-- EXTBENCH-RSI1:BEGIN -->
 ## Standardized External Benchmark: `EXTBENCH-RSI-1` (`OMEGA-000002138 ALLOWED`)
 
-> **Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent External Reproductions: `0` (`EXTERNAL_REPRODUCTION_PENDING`).**
+> **Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions of CAIN-42: `1` signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: `0` · This benchmark has not been repeated externally.**
 
 [`experiments/extbench_rsi1/`](experiments/extbench_rsi1/) evaluates CAIN-42's MCPGate-governed evolutionary ML-engineering harness on **6 canonical public third-party datasets** (UCI Breast Cancer, Digits, Wine, Iris, Diabetes + StatLib California Housing 4k; 3 fixed seeds; 24 evaluations/arm; zero constructed tasks):
 
