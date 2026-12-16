@@ -1,7 +1,7 @@
 <!-- EXTBENCH-RSI1:BEGIN -->
 ## Standardized External Benchmark: `EXTBENCH-RSI-1` (`OMEGA-000002138 ALLOWED`)
 
-> **Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions of CAIN-42: `1` signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: `0` · This benchmark has not been repeated externally.**
+> **Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External reproductions of CAIN-42: `1` signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · This benchmark is an internal study.**
 
 [`experiments/extbench_rsi1/`](experiments/extbench_rsi1/) evaluates CAIN-42's MCPGate-governed evolutionary ML-engineering harness on **6 canonical public third-party datasets** (UCI Breast Cancer, Digits, Wine, Iris, Diabetes + StatLib California Housing 4k; 3 fixed seeds; 24 evaluations/arm; zero constructed tasks):
 
@@ -77,7 +77,7 @@ They are **study-signed, not OMEGA-sealed**, and they are not external benchmark
 
 ## Honest scope
 
-The **engines are withheld**, so this is a record-level lab: you recompute the published statistics from the published rows, not the original training. The data are constructed microcosms unless a bundle says otherwise. External attestations: signed work by **2 people**. Amanda's [signed paid review](https://github.com/cainstudio/cain-42-external-review-ledger) of 8 December 2026 reports 165 offline checks passed across 100 public repositories. [Darla Brown](https://zenodo.org/records/25246277) reproduced the frozen KSR-81R engine on her own device on 15 December 2026 (run output not public yet). Independent scientific replications: **0**.
+The **engines are withheld**, so this is a record-level lab: you recompute the published statistics from the published rows, not the original training. The data are constructed microcosms unless a bundle says otherwise. External attestations: signed work by **2 people**. Amanda's [signed paid review](https://github.com/cainstudio/cain-42-external-review-ledger) of 8 December 2026 reports 165 offline checks passed across 100 public repositories. [Darla Brown](https://zenodo.org/records/25246277) reproduced the frozen KSR-81R engine on her own device on 15 December 2026 (run output not public yet).
 
 If you want to verify the artifacts themselves, clone [cain-42-rsi-evidence](https://github.com/cainstudio/cain-42-rsi-evidence) and run `verify_all.py`.
 

@@ -25,6 +25,6 @@ If you can make a claim fail its own stated falsifier — a cold search matching
 - a screenshot without rows;
 - a comparison to a frontier benchmark CAIN has not run.
 
-No payment is offered. There is currently **1** signed external offline review, by [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid; 165 checks across 100 repositories), **1** signed external reproduction, by [Darla Brown](https://zenodo.org/records/25246277) (frozen KSR-81R engine), and **0** independent scientific replications; the [reviewer ledger](https://github.com/cainstudio/cain-42-external-review-ledger) records the status.
+No payment is offered. There is currently **1** signed external offline review, by [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (paid; 165 checks across 100 repositories), and **1** signed external reproduction, by [Darla Brown](https://zenodo.org/records/25246277) (frozen KSR-81R engine); the [reviewer ledger](https://github.com/cainstudio/cain-42-external-review-ledger) records the status.
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
