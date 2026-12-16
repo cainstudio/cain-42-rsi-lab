@@ -77,7 +77,7 @@ They are **study-signed, not OMEGA-sealed**, and they are not external benchmark
 
 ## Honest scope
 
-The **engines are withheld**, so this is a record-level lab: you recompute the published statistics from the published rows, not the original training. The data are constructed microcosms unless a bundle says otherwise. External reviewer attestations: **0**.
+The **engines are withheld**, so this is a record-level lab: you recompute the published statistics from the published rows, not the original training. The data are constructed microcosms unless a bundle says otherwise. External attestations: **1 signed and published**, by [Darla Brown](https://zenodo.org/records/25246277), who reproduced the frozen KSR-81R engine on her own device on 15 December 2026 (run output not public yet). Independent scientific replications: **0**.
 
 If you want to verify the artifacts themselves, clone [cain-42-rsi-evidence](https://github.com/cainstudio/cain-42-rsi-evidence) and run `verify_all.py`.
 
